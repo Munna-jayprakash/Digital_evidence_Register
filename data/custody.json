@@ -1,0 +1,9 @@
+[
+    {
+        "evidence_id": "EV001",
+        "given_by": "Officer A",
+        "received_by": "Examiner B",
+        "timestamp": "2026-11-13T23:04:08",
+        "purpose": "Forensic examination"
+    }
+]
